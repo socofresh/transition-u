@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TransitionU Financial Literacy Assistant</title>
+  <style>
+    html,body{height:100%;margin:0;background:#fff}
+    /* Hide the small launcher so it looks like a clean embed */
+    .vf-chat-launcher{display:none!important}
+  </style>
+</head>
+<body>
+  <script type="text/javascript">
+    (function(d,t){
+      var v=d.createElement(t),s=d.getElementsByTagName(t)[0];
+      v.onload=function(){
+        window.voiceflow.chat.load({
+          verify:{projectID:'68b97ab1f05b5b637cc67cde'},
+          url:'https://general-runtime.voiceflow.com',
+          versionID:'production'
+        }).then(()=>{ window.voiceflow.chat.open(); });
+      };
+      v.src='https://cdn.voiceflow.com/widget-next/bundle.mjs';
+      v.type='text/javascript';
+      s.parentNode.insertBefore(v,s);
+    })(document,'script');
+  </script>
+</body>
+</html>
